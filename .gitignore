@@ -1,0 +1,14 @@
+
+*.pyc
+__pycache__/
+.venv/
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+output/
+
+.DS_Store
+Thumbs.db
